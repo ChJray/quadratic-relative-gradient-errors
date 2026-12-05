@@ -6,9 +6,9 @@
 
 ## Research credit
 
-My research area is outside theory. I initiated an overnight research sprint and am releasing the results. **Astra in OpenAI Codex identified the specific problem studied in this paper and worked out the solution itself.** Astra derived the main results, designed the algorithms, developed the proofs, and drafted the manuscript. Follow-up work included a separate review by Claude and machine checking of the three main theorems in Lean.
+I am not a theory researcher. **Astra in OpenAI Codex identified the specific problem studied in this paper and worked out the solution itself.** Astra derived the main results, designed the algorithms, developed the proofs, and drafted the manuscript. Follow-up work included a separate review by Claude and machine checking of the three main theorems in Lean.
 
-我的研究方向不在理论。这次夜间研究由我发起，成果由我整理发布。**稿件所研究的具体问题由 OpenAI Codex 里的 Astra 自己发现并解决。** 主要定理、算法和证明由 Astra 推导，论文初稿也由 Astra 撰写。后续请 Claude 做了独立审阅，并用 Lean 对主稿的三个主定理做了形式化核验。
+本人并非理论方向。**稿件所研究的具体问题由 OpenAI Codex 里的 Astra 自己发现并解决。** 主要定理、算法和证明由 Astra 推导，论文初稿也由 Astra 撰写。后续请 Claude 做了独立审阅，并用 Lean 对主稿的三个主定理做了形式化核验。
 
 ## Main results
 
