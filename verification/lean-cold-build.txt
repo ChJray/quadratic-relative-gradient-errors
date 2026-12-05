@@ -1,0 +1,549 @@
+203 local proof modules,  1 roots
+Archive SHA-256  a3f2ace315471d557936f5c9e9093502f58d15df9b074166134b010ddc32138f
+Source manifest SHA-256  f8368bac92ba3f4bc4fa79a2cfdaebec7c321f4e9e3f1e2d3c52afbaede6fa73
+Unpacked user archive. Rebuilding every local Lean module with an initially empty object directory.
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Checking CertCore
+Checking CertArithmetic
+Checking CertBernstein
+Checking CertPhysicalMatrices
+Checking CertController256
+Checking CertControllerPanels
+Checking CertReadout
+Checking CertMono256
+Checking Dynamic
+Checking DynamicInterpolation
+Checking DynamicMoments
+Checking DynamicFixed
+Checking Plateau
+Checking CertPrimal
+Checking CertPrimal256
+Checking CertSpan
+Checking CertNine
+Checking CertPhysicalForms
+Checking DynamicPhysical
+Checking CertPhysicalTrajectory
+Checking CertTen
+Checking ConicSeparation
+Checking ResolventRoot
+Checking ResolventBound
+Checking Rate
+Checking ResolventFilter
+Checking ResolventHull
+Checking ResolventRay
+Checking FaberCandidate
+Checking FaberScalar
+Checking DynamicTrace
+Checking DynamicAlgebra
+Checking DynamicCone
+Checking DynamicCoordinates
+Checking DynamicPerturbation
+Checking DynamicSpectral
+Checking DynamicDualSound
+Checking DynamicReadout
+Checking DynamicAnchor
+Checking SDPBridgeAtoms
+Checking DynamicStandard
+Checking DynamicMixtures
+Checking SDPBridgeCone
+Checking SDPBridgeDual
+Checking SDPBridgeAlgorithm
+Checking SlaterGrid
+Checking SlaterPoint
+Checking FirstImprovement
+Checking DynamicGames
+Checking PolynomialPolicy
+Checking FaberEnvelope
+Checking FaberRange
+Checking PlateauCircle
+Checking PlateauDisk
+Checking GreenTransfer
+Checking GreenSegment
+Checking FaberSegment
+Checking FaberVerifiedWeakEnvelope
+'QuadraticRate.weak_faber_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaberVerifiedRMTCindex
+Checking FaberVerifiedRMTTo_mathlib
+Checking FaberVerifiedRMTUniform
+Checking FaberVerifiedRMTHurwitz
+Checking FaberVerifiedRMTDeriv_inj
+Checking FaberVerifiedRMTDefs
+Checking FaberVerifiedRMTSpaces
+Checking FaberVerifiedRMTEtape2
+Checking FaberVerifiedRMTHas_sqrt
+Checking FaberVerifiedRMTMontel
+'montel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaberVerifiedRMTMain
+'RMT' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaberVerifiedPrimitives
+Checking FaberVerifiedExterior
+'QuadraticRate.ExteriorChart.riemann_invertedExterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.riemann_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaberVerifiedWalsh
+'QuadraticRate.ExteriorChart.bernsteinWalsh_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaberClassical
+Checking PlateauHull
+Checking PlateauShear
+Checking PlateauBudget
+Checking PlateauCertificate
+Checking PlateauReal
+Checking PlateauQuadrature
+Checking PlateauNormal
+Checking PlateauNormalGame
+Checking PlateauGreenGame
+Checking SegmentGames
+Checking PlateauChebyshev
+Checking NoiselessRate
+Checking PositiveRate
+Checking FaberVerifiedRate
+'QuadraticRate.ExteriorChart.normal_lower_greenRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaberVerifiedStarlike
+'QuadraticRate.ExteriorChart.DiskChart.recenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.DiskChart.logDerivative_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaberVerifiedCoefficients
+'QuadraticRate.ExteriorChart.DiskChart.taylor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaberVerifiedPolynomial
+'QuadraticRate.ExteriorChart.DiskChart.faberPolynomial_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.DiskChart.faberPolynomial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaberVerifiedRemainder
+'QuadraticRate.ExteriorChart.DiskChart.faber_exterior_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuadraticRate.ExteriorChart.DiskChart.remainder_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.DiskChart.faber_remainder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaberVerifiedReality
+FaberVerifiedReality.lean:18:55: warning: This simp argument is unused:
+  ← mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵,̵m̵,̵←̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵v̵0̵]̵[̲l̲,̲ ̲m̲,̲ ̲v̲0̲]̲
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FaberVerifiedReality.lean:18:94: warning: This simp argument is unused:
+  ← mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵,̵m̵,̵←̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵v̵0̵]̵[̲l̲,̲ ̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲v̲0̲]̲
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FaberVerifiedReality.lean:72:66: warning: unused variable `hK`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Checking FaberVerifiedRay
+FaberVerifiedRay.lean:73:50: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h̵,̵d, ̲z, ̲Function.comp_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FaberVerifiedRay.lean:73:56: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵d̵,̵z̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵[̲h̲,̲ ̲d̲,̲ ̲z̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FaberVerifiedRay.lean:73:79: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FaberVerifiedRay.lean:73:79: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+FaberVerifiedRay.lean:73:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuadraticRate.ExteriorChart.endpoint_faberRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaberVerifiedRealPolynomial
+Checking FreeRandomComplexification
+Checking FaberOperatorMean
+FaberOperatorMean.lean:97:0: warning: automatically included section variable(s) unused in theorem `QuadraticRate.OperatorMean.coefficient_norm_le_two`:
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checking FaberOperatorKernel
+FaberOperatorKernel.lean:18:0: warning: automatically included section variable(s) unused in theorem `QuadraticRate.ExteriorChart.DiskChart.operatorDen_diff`:
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FaberOperatorKernel.lean:22:8: warning: automatically included section variable(s) unused in theorem `_private.FaberOperatorKernel.0.QuadraticRate.ExteriorChart.num`:
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FaberOperatorKernel.lean:35:8: warning: automatically included section variable(s) unused in theorem `_private.FaberOperatorKernel.0.QuadraticRate.ExteriorChart.den_inner`:
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FaberOperatorKernel.lean:74:0: warning: automatically included section variable(s) unused in theorem `QuadraticRate.ExteriorChart.DiskChart.operatorKernel_zero`:
+  [CompleteSpace E]
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checking FaberOperatorPolynomial
+Checking PlateauPower
+Checking PlateauBarrier
+Checking PlateauCosine
+Checking PlateauFrontier
+Checking PlateauBarrierCircle
+Checking PlateauJoin
+Checking PlateauOuterBudget
+Checking PlateauSharp
+Checking DynamicRMS
+Checking DynamicRandom
+Checking DynamicRMSOptimal
+Checking SDPBridgeUpper
+Checking DynamicRMSGames
+Checking DynamicSeeded
+Checking PlateauEscapeUpper
+Checking PlateauSector
+Checking GreenCornerGeometry
+Checking GreenSchur
+GreenSchur.lean:43:30: warning: This simp argument is unused:
+  abs_of_nonneg (norm_nonneg _)
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵o̵r̵m̵_̵r̵e̵a̵l̵,̵a̵b̵s̵_̵o̵f̵_̵n̵o̵n̵n̵e̵g̵ ̵(̵n̵o̵r̵m̵_̵n̵o̵n̵n̵e̵g̵ ̵_̵)̵,̵h̵p̵.̵n̵e̵'̵]̵[̲t̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲o̲r̲m̲_̲r̲e̲a̲l̲,̲ ̲h̲p̲.̲n̲e̲'̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GreenSchur.lean:48:4: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checking GreenCornerBound
+Checking GreenPhysicalChart
+Checking GreenUniformBudget
+GreenUniformBudget.lean:51:16: warning: unused variable `he1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+GreenUniformBudget.lean:72:65: warning: 'change _ ≤ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checking FaberVerifiedPositive
+'QuadraticRate.ExteriorChart.physical_green_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.physical_green_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.physical_green_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PlateauGeometry
+Checking PlateauWedge
+Checking PlateauClamp
+Checking PlateauComplete
+Checking PlateauGames
+Checking FaberVerifiedComplexity
+'QuadraticRate.ExteriorChart.physical_accuracy_policy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.physical_escape_halving_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CurvatureScaling
+'FiniteHorizon.Dynamic.changingGuarantees_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.physical_escape_halving_theta_all_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking DynamicZeroCompact
+Checking DynamicZeroLimit
+Checking DynamicZeroGames
+Checking DynamicAttained
+Checking DynamicHaar
+Checking DynamicIsotropy
+Checking DynamicReplica
+Checking DynamicResist
+Checking DynamicResistSpace
+Checking DynamicResistGame
+Checking FreeRandomPolicy
+Checking FreeRandomRMS
+Checking FreeRandomPointwise
+Checking EqualCurvatureSteps
+'FiniteHorizon.Dynamic.equal_steps_all_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaberBoundaryAtom
+FaberBoundaryAtom.lean:87:45: warning: This simp argument is unused:
+  Complex.mul_re
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵o̵m̵p̵l̵e̵x̵.̵a̵d̵d̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵u̵b̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵a̵d̵d̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵u̵b̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵n̵e̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵n̵e̵_̵i̵m̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵z̵e̵r̵o̵_̵a̵d̵d̵,̵z̵e̵r̵o̵_̵s̵u̵b̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵o̵r̵m̵S̵q̵_̵a̵p̵p̵l̵y̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵i̵m̵]̵[̲C̲o̲m̲p̲l̲e̲x̲.̲a̲d̲d̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲u̲b̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲a̲d̲d̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲u̲b̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲n̲e̲_̲r̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲n̲e̲_̲i̲m̲,̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲,̲ ̲z̲e̲r̲o̲_̲s̲u̲b̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲o̲r̲m̲S̲q̲_̲a̲p̲p̲l̲y̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲i̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FaberBoundaryAtom.lean:87:60: warning: This simp argument is unused:
+  Complex.mul_im
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵o̵m̵p̵l̵e̵x̵.̵a̵d̵d̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵u̵b̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵a̵d̵d̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵u̵b̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵n̵e̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵n̵e̵_̵i̵m̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵z̵e̵r̵o̵_̵a̵d̵d̵,̵z̵e̵r̵o̵_̵s̵u̵b̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵o̵r̵m̵S̵q̵_̵a̵p̵p̵l̵y̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵i̵m̵]̵[̲C̲o̲m̲p̲l̲e̲x̲.̲a̲d̲d̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲u̲b̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲a̲d̲d̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲u̲b̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲n̲e̲_̲r̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲n̲e̲_̲i̲m̲,̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲,̲ ̲z̲e̲r̲o̲_̲s̲u̲b̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲o̲r̲m̲S̲q̲_̲a̲p̲p̲l̲y̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FaberBoundaryAtom.lean:63:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Checking FaberBoundaryCoefficient
+Checking FaberVerifiedContact
+Checking FaberSharpMaximum
+Checking FaberCompactLimit
+Checking FaberVerifiedPeak
+FaberVerifiedPeak.lean:37:54: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.div_re, ̲Complex.mul_re, ̲Complex.mul_im, ̲Complex.ofReal_re, ̲Complex.ofReal_im,
+      Complex.conj_re, ̲Complex.conj_im, ̲zero_mul, ̲sub_zero,̵z̵e̵r̵o̵_̵a̵d̵d̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FaberVerifiedPeak.lean:53:42: warning: This simp argument is unused:
+  f
+
+Hint: Omit it from the simp argument list.
+  simp [f̵,̵d]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FaberVerifiedPeak.lean:53:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+FaberVerifiedPeak.lean:53:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Checking FaberVerifiedPeakLimit
+Checking FaberVerifiedBoundaryLimit
+Checking HaarDisintegration
+Checking HaarOrientation
+Checking HaarHouseholder
+Checking HaarFlag
+Checking FreeRandomGeometry
+Checking FreeRandomBall
+Checking HaarBall
+HaarBall.lean:26:0: warning: automatically included section variable(s) unused in theorem `ICML.Haar.align_apply`:
+  [MeasurableSpace V]
+  [BorelSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace V] [BorelSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checking HaarCompletion
+HaarCompletion.lean:20:0: warning: automatically included section variable(s) unused in theorem `ICML.Haar.direction_mem`:
+  [MeasurableSpace V]
+  [BorelSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace V] [BorelSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+HaarCompletion.lean:25:0: warning: automatically included section variable(s) unused in theorem `ICML.Haar.direction_norm`:
+  [MeasurableSpace V]
+  [BorelSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace V] [BorelSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+HaarCompletion.lean:31:0: warning: automatically included section variable(s) unused in theorem `ICML.Haar.radius_direction`:
+  [MeasurableSpace V]
+  [BorelSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace V] [BorelSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+HaarCompletion.lean:55:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+HaarCompletion.lean:48:0: warning: automatically included section variable(s) unused in theorem `ICML.Haar.radial_dir`:
+  [MeasurableSpace V]
+  [BorelSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace V] [BorelSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checking HaarFrame
+HaarFrame.lean:19:0: warning: automatically included section variable(s) unused in theorem `ICML.Haar.zero_perp_mem`:
+  [MeasurableSpace V]
+  [BorelSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace V] [BorelSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+HaarFrame.lean:25:0: warning: automatically included section variable(s) unused in theorem `ICML.Haar.extend_known`:
+  [MeasurableSpace V]
+  [BorelSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace V] [BorelSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checking HaarQuery
+Checking HaarProgram
+HaarProgram.lean:21:0: warning: automatically included section variable(s) unused in theorem `ICML.Haar.histSpan_congr`:
+  [FiniteDimensional ℝ V]
+  [MeasurableSpace V]
+  [BorelSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ V] [MeasurableSpace V] [BorelSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+HaarProgram.lean:31:0: warning: automatically included section variable(s) unused in theorem `ICML.Haar.histSpan_actual`:
+  [MeasurableSpace V]
+  [BorelSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace V] [BorelSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+HaarProgram.lean:59:0: warning: automatically included section variable(s) unused in theorem `ICML.Haar.orientation_refined`:
+  [MeasurableSpace V]
+  [BorelSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace V] [BorelSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+HaarProgram.lean:65:8: warning: automatically included section variable(s) unused in theorem `ICML.Haar.ortho_mul`:
+  [MeasurableSpace V]
+  [BorelSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace V] [BorelSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+HaarProgram.lean:69:0: warning: automatically included section variable(s) unused in theorem `ICML.Haar.agrees_on_known`:
+  [MeasurableSpace V]
+  [BorelSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace V] [BorelSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+HaarProgram.lean:75:0: warning: automatically included section variable(s) unused in theorem `ICML.Haar.inverse_agrees_on_known`:
+  [MeasurableSpace V]
+  [BorelSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace V] [BorelSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checking HaarPath
+Checking HaarStage
+HaarStage.lean:47:0: warning: automatically included section variable(s) unused in theorem `ICML.Haar.refined_meas`:
+  [MeasurableSpace V]
+  [BorelSpace V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace V] [BorelSpace V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checking HaarBasis
+Checking HaarStep
+Checking HaarStart
+Checking HaarCoupling
+Checking FreeRandomInstance
+Checking FreeRandomReveal
+Checking FreeRandomCoupling
+Checking FreeRandomTranscript
+Checking FreeRandomEnd
+Checking FreeRandomBridge
+Checking PlateauNormalRate
+Checking PlateauSeeded
+Checking PaperMain
+Checking FreeRandomMain
+Checking FreeRandomGreen
+Checking FaberExactFourteen
+'QuadraticRate.ExteriorChart.DiskChart.faber_remainder_bound_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuadraticRate.ExteriorChart.physicalClassicalFaber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.physical_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking VasinLensGeometry
+Checking VasinLensRate
+Checking VasinUniformBudget
+Checking FaberVerifiedLeastBudget
+'QuadraticRate.ExteriorChart.uniform_least_accuracy_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.uniform_span_and_minimax_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.pre_escape_randomized_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaberVerifiedEscapeWitness
+'QuadraticRate.ExteriorChart.escape_time_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.pre_escape_fixed_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FreeRandomSuccessUpper
+Checking FaberVerifiedSuccessBudget
+'QuadraticRate.ExteriorChart.uniform_success_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FreeRandomUniformController
+Checking FreeRandomEqualMoments
+Checking FreeRandomEqualLower
+Checking FreeRandomEqualLimit
+FreeRandomEqualLimit.lean:35:14: warning: This simp argument is unused:
+  f
+
+Hint: Omit it from the simp argument list.
+  simp [f̵,̵A.g_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Checking FreeRandomEqualMain
+Checking FreeRandomClosedController
+Checking FreeRandomFourteen
+Checking FreeRandomFourteenUniform
+Checking GradedCoordinates
+Checking PrimalBasisChange
+Checking GradedPrimal
+'FiniteHorizon.Dynamic.graded_primal_values_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteHorizon.Dynamic.gradedM_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.graded_finite_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GreenSegmentChart
+'QuadraticRate.ExteriorChart.segment_exterior_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NoiselessExact
+'ICML.Paper.noiseless_finite_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.noiseless_exact_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PaperGreenRate
+'ICML.Paper.paper_rate_is_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PaperCurve
+'ICML.Paper.manuscript_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.manuscript_random_and_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.manuscript_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.manuscript_finite_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PaperFourteenPolicy
+'ICML.Paper.manuscript_upper_policy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PrimalBasisMatrices
+Checking PaperThreeTheorems
+'ICML.Paper.graded_finite_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteHorizon.Dynamic.graded_primal_values_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.finite_horizon_all_curvatures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteHorizon.Dynamic.uniform_controller_above_primal_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ICML.Paper.equal_curvature_games' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.finite_fixed_randomized_witness_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.noiseless_exact_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.paper_rate_is_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.manuscript_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.manuscript_upper_controller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.manuscript_random_and_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.manuscript_finite_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.manuscript_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.uniform_span_and_minimax_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.uniform_least_accuracy_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.uniform_success_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.physical_escape_halving_theta_all_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuadraticRate.ExteriorChart.escape_time_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.pre_escape_fixed_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.ExteriorChart.pre_escape_randomized_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.pre_escape_finite_randomized_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking QuadraticAudit
+AUDIT PASS: 203 local modules, 2419 theorem declarations, transitive axioms [propext, Quot.sound, Classical.choice]
+'ICML.Paper.finite_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.Paper.unrestricted_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteHorizon.Dynamic.deterministic_unrestricted_minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteHorizon.Dynamic.finite_budget_span_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.NoiselessRate.noiseless_root_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.PositiveRate.envelope_and_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.PlateauSeeded.sharp_game_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.PlateauSeeded.accuracy_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteHorizon.Dynamic.deterministic_span_minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteHorizon.Dynamic.conditional_randomized_span_minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteHorizon.Dynamic.uniform_conditional_rms_above_primal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.FirstImprovement.first_improving_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.PlateauGames.sharp_game_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.PlateauComplete.sharp_stagnation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.PlateauNormalRate.normal_corner_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.SegmentGames.segment_game_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ICML.PlateauChebyshev.sharp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.faber_game_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRate.scaled_resolvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  204 modules checked in 863.0 s

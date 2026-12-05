@@ -1,0 +1,25 @@
+{
+  "manuscript_pdf": "ICML匿名主稿.pdf",
+  "pdf_sha256": "aec0c0fdb8c6005f003a117a58ca6de85229d704497f8be98d3d373a5b8caf4a",
+  "source_archive_sha256": "0206ca383d3a6a8f7b5f2acf42678d7b9a8d1d33a47a759a1d8134bf8105a36e",
+  "statements": {
+    "thm:fixed-dynamic": {
+      "file": "exact_sdp.tex",
+      "first_line": 3,
+      "file_sha256": "4c569d3ef71d0d8347919b1c2a67a8a924b8583cdcd32f7b8b956346438b8fdc",
+      "theorem_tex": "\\begin{theorem}[Fixed and changing reports have the same minimax value]\\label{thm:fixed-dynamic}\nAt each fixed budget $T$, the infimal guaranteed relative Euclidean distance for arbitrary changing errors equals the minimax value for a single fixed affine report. The supremum is over all finite dimensions at this budget. Its square is the value $h_T$ of \\eqref{eq:finite-sdp}. Deterministic methods with predetermined scalar coefficients approach this value with exactly $T$ reports. The same value holds for conditional relative second-moment errors in worst-case RMS distance, even if algorithms may use unrestricted randomized queries and the dimension supremum is taken at each horizon.\n\\end{theorem}"
+    },
+    "thm:main": {
+      "file": "main.tex",
+      "first_line": 71,
+      "file_sha256": "1630bdd3baac4b44778c8251777e9845fd60b66cafe725a24cdb197fae6538a1",
+      "theorem_tex": "\\begin{theorem}[Minimax distance at every horizon]\\label{thm:main}\nLet $R_{\\mathcal Q}(T)$ be the minimax distance ratio. If $\\kappa\\ge2$, $0\\le\\delta<1$, $T\\ge0$, then\n\\[\n  r_*^T\\le R_{\\mathcal Q}(T)\\le C r_*^T\n\\]\nwith $C=14$. Here $r_*=1/|\\Phi(0)|$, where $\\Phi$ maps the exterior of the convex hull of the disks $\\overline B(\\mu,\\delta\\mu)$ and $\\overline B(L,\\delta L)$ onto the exterior of the unit disk, normalized at infinity. The upper applies to deterministic span methods with pointwise or conditional RMS errors. The lower applies to unrestricted measurable randomized algorithms in worst-case RMS distance, allowing the dimension to grow with $T$. For any positive slack a finite-dimensional fixed affine instance, independent of the realized coins, attains the lower bound up to that slack. Consequently, for $0<\\epsilon\\le1/2$,\n\\[\n D_{\\mathcal Q}(\\kappa,\\delta,\\epsilon)=\\Theta(K^p\\log(1/\\epsilon)).\n\\]\nThe same order holds at any fixed success probability in $(0,1)$ under pointwise errors, with constants allowed to depend on that probability.\n\\end{theorem}"
+    },
+    "th:escape": {
+      "file": "escape_short.tex",
+      "first_line": 3,
+      "file_sha256": "13f87b43af45eddcc0d9b6492ae0164a9c755faf0bc31c9a25f705903f9b6feb",
+      "theorem_tex": "\\begin{theorem}[Exact initial stagnation]\\label{th:escape}\nFor each fixed $0<\\delta<1$, as $\\kappa\\to\\infty$,\n\\[\n  T_{\\rm esc}=\\Theta_\\delta(\\kappa^p),\\qquad\n  p=(1+2\\arccos(\\delta)/\\pi)^{-1}.\n\\]\nBelow the first improving budget the minimax distance ratio is exactly one. A single fixed real affine report suffices for the lower bound against span methods, with the usual dimension lift for arbitrary randomized queries.\n\\end{theorem}"
+    }
+  }
+}
